@@ -1,0 +1,40 @@
+#clock{
+    height: 350px;
+    width: 350px;
+    background: url("../img/clock.jpg");
+    background-size: cover;
+    position: relative;
+}
+
+
+#hr{
+    height: 90px;
+    width: 3px;
+    background-color: red;
+    position: absolute;
+    left: 175px;
+    top: 88px;
+    transform-origin: bottom;
+
+}
+#min{
+    height: 120px;
+    width: 2px;
+    background-color: rgb(0, 255, 98);
+    position: absolute;
+    left: 175.9px;
+    top: 58px;
+    transform-origin: bottom;
+
+}
+#sec{
+    height: 149px;
+    width: 1px;
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    left: 176.3px;
+    top: 28px;
+    
+    transform-origin: bottom;
+}
+

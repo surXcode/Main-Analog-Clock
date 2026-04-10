@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Title Here</title>
+    <link rel="shortcut icon" href="./img/clock.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="./css/style.css"> <!-- Link to your CSS file -->
+</head>
+<body>
+    <div id="clock">
+        <div id="hr"></div>
+        <div id="min"></div>
+        <div id="sec"></div>
+    </div>
+
+    <script src="./js/script.js"></script> <!-- Link to your JavaScript file -->
+</body>
+</html>
+
+
+<!-- 
+360 deg > 60 sec
+1sec > 6 deg
+s sec > 6*s deg
+
+
+360 deg > 60min
+m min > 6 * min
+
+360deg > 12h
+1 h > 30deg
+h hour > 30*h hours
+
+
+
+
+30 deg > 60 min
+
+
+
+
+function clock(){
+    let date = new Date();
+    let hours = date.getHours();
+    let minutes = date.getMinutes();
+    let seconds = date.getSeconds();
+    //console.log(date);
+    //console.log(hours);
+    //console.log(minutes);
+    //console.log(seconds);
+
+    h_rotation=(30*hours) + (minutes/2)
+    m_rotation = 6*minutes
+    s_rotation=6*seconds
+
+    //console.log(hr);
+    hr.style.transform="rotat("+h_rotation+"deg)";
+    hr.style.transform="rotat("+m_rotation+"deg)";
+    hr.style.transform="rotat("+s_rotation+"deg)";
+    
+
+}
+
+
+
+
+-->
